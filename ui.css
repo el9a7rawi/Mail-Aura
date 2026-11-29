@@ -253,6 +253,12 @@ a.ghost-btn { text-decoration: none; }
   background: var(--accent-soft); color: var(--accent);
   border-color: color-mix(in srgb, var(--accent) 22%, transparent);
 }
+/* Neutral outcomes (empty page, mode change, nothing to act on) must not
+   borrow the green that is reserved for a completed successful check. */
+.status.info {
+  background: var(--muted-soft); color: var(--muted);
+  border-color: color-mix(in srgb, var(--muted) 25%, transparent);
+}
 .status::before {
   content: ""; flex: 0 0 auto; width: 16px; height: 16px; border-radius: 50%;
   display: grid; place-items: center; font-size: 10px; line-height: 1;
@@ -260,27 +266,19 @@ a.ghost-btn { text-decoration: none; }
 }
 .status:not(:empty)::before { content: "✓"; }
 .status.error:not(:empty)::before { content: "!"; background: var(--danger); }
+.status.info:not(:empty)::before { content: "i"; background: var(--muted); }
 .status.busy:not(:empty)::before {
   content: ""; background: transparent;
   border: 2px solid var(--accent-soft); border-top-color: var(--accent);
   animation: status-spin 0.7s linear infinite;
 }
 .status.show:not(:empty) { animation: status-in 0.34s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
-/* The draining line makes the auto-dismiss timing visible instead of abrupt. */
-.status.show::after {
-  content: ""; position: absolute; inset-inline-start: 0; bottom: 0;
-  width: 100%; height: 2px; border-radius: 0 0 10px 10px;
-  background: currentColor; opacity: 0.35; transform-origin: inline-start center;
-  animation: status-drain var(--status-duration, 5s) linear forwards;
-}
-.status.busy.show::after { animation: none; width: 0; }
 @keyframes status-in {
   from { opacity: 0; transform: translateY(-8px) scale(0.98); }
   60% { transform: translateY(1px) scale(1.005); }
   to { opacity: 1; transform: none; }
 }
 @keyframes status-spin { to { transform: rotate(360deg); } }
-@keyframes status-drain { from { transform: scaleX(1); } to { transform: scaleX(0); } }
 
 /* ===== Cards ===== */
 .card {

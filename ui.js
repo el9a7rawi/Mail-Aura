@@ -138,11 +138,11 @@ function setStatus(message, kind = '') {
   node.textContent = message;
   node.classList.toggle('error', kind === 'error');
   node.classList.toggle('busy', kind === 'busy');
+  node.classList.toggle('info', kind === 'info');
   node.classList.remove('show');
   if (!message) return;
 
   const duration = kind === 'error' ? 7000 : 5000;
-  node.style.setProperty('--status-duration', `${duration}ms`);
   // Replaying the entry animation needs a style flush; the node itself stays
   // mounted so the polite live region keeps working.
   void node.offsetWidth;
@@ -301,7 +301,7 @@ async function scanPage(token) {
     if (!emails.length) {
       results = [];
       render();
-      setStatus(t('statusNoEmails'));
+      setStatus(t('statusNoEmails'), 'info');
       return;
     }
     await verifyList(emails, '', token);
@@ -410,7 +410,7 @@ async function copyOne(result) {
 async function copyValid() {
   const emails = results.filter((result) => GOOD.has(result.confidence.status)).map((result) => result.email);
   if (!emails.length) {
-    setStatus(t('statusNoValidToCopy'), 'error');
+    setStatus(t('statusNoValidToCopy'), 'info');
     return;
   }
   const ok = await copyText(emails.join('\n'));
@@ -420,7 +420,7 @@ async function copyValid() {
 async function copyVisible() {
   const emails = visibleResults().map((result) => result.email);
   if (!emails.length) {
-    setStatus(t('statusNoVisibleToCopy'), 'error');
+    setStatus(t('statusNoVisibleToCopy'), 'info');
     return;
   }
   const ok = await copyText(emails.join('\n'));
@@ -429,7 +429,7 @@ async function copyVisible() {
 
 function exportCsv() {
   if (!results.length) {
-    setStatus(t('statusNoExport'), 'error');
+    setStatus(t('statusNoExport'), 'info');
     return;
   }
 
@@ -593,7 +593,7 @@ function bindEvents() {
     saveSettings(settings);
     setStatus(settings.privacy
       ? t('connectionPrivate')
-      : t('connectionOnline'));
+      : t('connectionOnline'), 'info');
   });
 
   els.highlightPage.addEventListener('change', async () => {
@@ -624,7 +624,7 @@ function bindEvents() {
     await saveSettings(settings);
     applySettingsToUI();
     render();
-    setStatus(t('statusReset'));
+    setStatus(t('statusReset'), 'info');
   });
 
   els.searchToggle.addEventListener('click', () => {
@@ -683,7 +683,7 @@ async function pendingResult() {
     setBusy(false);
     results = [result];
     render();
-    setStatus(t('statusContextResult'));
+    setStatus(t('statusContextResult'), 'info');
   } catch {
     // Session storage is best-effort; the popup still opens normally without it.
   }

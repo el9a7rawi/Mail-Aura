@@ -6,6 +6,13 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- Notifications no longer draw the shrinking timer line.
+- Empty-page and other neutral outcomes use a muted `info` style instead of the
+  success green; green is reserved for completed checks and corrections.
+- Page email highlights now use a high-visibility amber mark with an underline.
+
 ## [0.1.9] - 2026-11-26
 
 ### Changed

@@ -56,7 +56,9 @@ function highlightEmails(emails) {
   if (!document.getElementById('mail-aura-highlight-style')) {
     const style = document.createElement('style');
     style.id = 'mail-aura-highlight-style';
-    style.textContent = '::highlight(mail-aura){background:#dfe2ff;color:#141826;}';
+    // Amber on dark ink stays visible on both light and dark pages; the
+    // underline also conveys the match without relying on colour alone.
+    style.textContent = '::highlight(mail-aura){background:#ffd23f;color:#141826;text-decoration:underline;text-decoration-thickness:2px;}';
     document.head.appendChild(style);
   }
 }
