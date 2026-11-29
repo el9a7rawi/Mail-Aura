@@ -40,11 +40,11 @@ Chrome und Chromium-Browser sind das Hauptziel. Firefox wird ab Version 140 übe
 | Allein anhand des Formats raten | Acht unabhängige Quellen plus lokale Signale |
 | Eingefügte Listen voller Duplikate | Duplikate vor der Überprüfung entfernt |
 | Manuelle CSV-Bereinigung | CSV-Import und -Export mit einem Klick |
-| Ein 100%-Abzeichen, das nichts bedeutet | Ein ehrlicher Wert, der für gültige Adressen bei 88 % begrenzt ist |
+| Ein 100%-Abzeichen, das nichts bedeutet | Ein Erfolgswert ab 100, reduziert nur durch echte Beweislücken |
 
 </div>
 
-Kein öffentlicher Dienst kann nachweisen, dass ein bestimmtes Postfach existiert, ohne tatsächlich eine E-Mail zu versenden. Mail Aura meldet daher einen **Konfidenzwert**, keine Garantie.
+Kein öffentlicher Dienst kann nachweisen, dass ein bestimmtes Postfach existiert, ohne tatsächlich eine E-Mail zu versenden. Mail Aura beginnt bei 100 % und zieht nur konkrete Lücken ab: widersprüchliche Quellen, eine korrigierte Domain, Risikosignale oder fehlende Hinweise. Es bleibt eine Schätzung, keine Garantie.
 
 ---
 

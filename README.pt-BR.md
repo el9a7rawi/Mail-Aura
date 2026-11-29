@@ -40,11 +40,11 @@ Chrome e navegadores Chromium são o foco principal. Firefox é compatível a pa
 | Adivinhar apenas pelo formato | Oito fontes independentes mais sinais locais |
 | Listas coladas cheias de duplicatas | Duplicatas removidas antes da verificação |
 | Limpeza manual de CSV | Importação e exportação de CSV com um clique |
-| Um selo de 100% que não significa nada | Uma pontuação honesta, limitada a 88% para endereços válidos |
+| Um selo de 100% que não significa nada | Uma pontuação de sucesso a partir de 100, reduzida apenas por falhas reais de evidência |
 
 </div>
 
-Nenhum serviço público consegue provar que uma caixa de correio específica existe sem enviar um e-mail real. Por isso, o Mail Aura informa uma **pontuação de confiança**, e não uma garantia.
+Nenhum serviço público pode provar que uma caixa específica existe sem enviar um e-mail real. O Mail Aura começa em 100% e subtrai apenas lacunas concretas: discordância entre fontes, domínio corrigido, sinais de risco ou falta de evidência. Continua sendo uma estimativa, não uma garantia.
 
 ---
 

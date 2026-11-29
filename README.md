@@ -41,11 +41,11 @@ Chrome and Chromium browsers are the primary target. Firefox is supported from v
 | Guess from format alone | Eight independent sources plus local signals |
 | Pasted lists full of duplicates | Duplicates removed before verification |
 | Manual CSV cleanup | One-click CSV import and export |
-| A 100% badge that means nothing | An honest score capped at 88% for valid addresses |
+| A 100% badge that means nothing | A success score from 100, reduced only by real evidence gaps |
 
 </div>
 
-No public service can prove that a specific mailbox exists without sending an actual email. Mail Aura therefore reports a **confidence score**, not a guarantee.
+No public service can prove that a specific mailbox exists without sending an actual email. Mail Aura starts at 100% and subtracts only concrete gaps — disagreement, a corrected domain, risk signals or missing evidence. It stays an estimate, not a guarantee.
 
 ---
 

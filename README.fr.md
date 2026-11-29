@@ -40,11 +40,11 @@ Chrome et les navigateurs Chromium sont la cible principale. Firefox est pris en
 | Deviner d'après le seul format | Huit sources indépendantes et des signaux locaux |
 | Des listes collées pleines de doublons | Doublons supprimés avant la vérification |
 | Nettoyage manuel du CSV | Import et export CSV en un clic |
-| Un badge 100 % qui ne veut rien dire | Un score honnête plafonné à 88 % pour les adresses valides |
+| Un badge 100 % qui ne veut rien dire | Un score de réussite à partir de 100, réduit seulement par des manques réels de preuve |
 
 </div>
 
-Aucun service public ne peut prouver qu'une boîte mail donnée existe sans envoyer un e-mail réel. Mail Aura affiche donc un **score de confiance**, et non une garantie.
+Aucun service public ne peut prouver qu'une boîte mail donnée existe sans envoyer un e-mail réel. Mail Aura part de 100 % et ne déduit que les manques concrets : désaccord des sources, domaine corrigé, signaux de risque ou preuves manquantes. Cela reste une estimation, pas une garantie.
 
 ---
 

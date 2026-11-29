@@ -40,11 +40,11 @@ Chrome y los navegadores Chromium son el objetivo principal. Firefox se admite d
 | Adivinar solo por el formato | Ocho fuentes independientes más señales locales |
 | Listas pegadas llenas de duplicados | Duplicados eliminados antes de la verificación |
 | Limpieza manual de CSV | Importación y exportación de CSV con un clic |
-| Una insignia del 100 % que no significa nada | Una puntuación honesta limitada al 88 % para direcciones válidas |
+| Una insignia del 100 % que no significa nada | Una puntuación de éxito desde 100, reducida solo por lagos reales de evidencia |
 
 </div>
 
-Ningún servicio público puede demostrar que un buzón específico existe sin enviar un correo real. Por eso, Mail Aura muestra una **puntuación de confianza**, no una garantía.
+Ningún servicio público puede demostrar que un buzón específico existe sin enviar un correo real. Mail Aura empieza en 100 % y solo resta carencias concretas: desacuerdo entre fuentes, un dominio corregido, señales de riesgo o falta de evidencia. Sigue siendo una estimación, no una garantía.
 
 ---
 
